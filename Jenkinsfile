@@ -3,17 +3,10 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'abhay8218/jenkins-nginx-app'
+        DOCKER_IMAGE = 'abhay8218/cloud-lab'
     }
 
     stages {
-
-        stage('Checkout') {
-            steps {
-                git branch: 'main',
-                url: 'https://github.com/Abhay8218/jenkins-nginx-app.git'
-            }
-        }
 
         stage('Build Docker Image') {
             steps {
